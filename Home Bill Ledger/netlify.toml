@@ -1,6 +1,0 @@
-# Used when the project is deployed from GitHub (or the Netlify CLI).
-# The site is the "site" folder. build-config.js writes site/config.js from the
-# SUPABASE_URL, SUPABASE_ANON_KEY and CURRENCY environment variables, if they are set.
-[build]
-  command = "node build-config.js"
-  publish = "site"
